@@ -6,3 +6,38 @@ database/*.db
 logs/
 reports/*.xlsx
 youtube/output/
+# Python virtual environments
+.venv/
+.venv_presenter/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local databases and generated data
+data/live/
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Database backups
+backups/postgres/
+*.dump
+
+# Logs
+*.log
+
+# Environment configuration
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
