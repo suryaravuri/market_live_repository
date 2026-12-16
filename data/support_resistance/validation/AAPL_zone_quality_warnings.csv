@@ -1,0 +1,122 @@
+SYMBOL,TIMEFRAME,ZONE_CSV_ROW,SEVERITY,ISSUE_CODE,MESSAGE
+AAPL,5m,4,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=10. Overlapping zones can affect this comparison.
+AAPL,5m,5,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=7. Overlapping zones can affect this comparison.
+AAPL,5m,8,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=3; matching swing points inside zone=4. Overlapping zones can affect this comparison.
+AAPL,5m,9,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,5m,9,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=1; matching swing points inside zone=2. Overlapping zones can affect this comparison.
+AAPL,5m,14,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=9. Overlapping zones can affect this comparison.
+AAPL,5m,15,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=7. Overlapping zones can affect this comparison.
+AAPL,5m,16,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,5m,17,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,5m,18,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,15m,3,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,15m,6,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=6; matching swing points inside zone=7. Overlapping zones can affect this comparison.
+AAPL,15m,7,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=6; matching swing points inside zone=11. Overlapping zones can affect this comparison.
+AAPL,15m,8,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=11. Overlapping zones can affect this comparison.
+AAPL,15m,9,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,15m,11,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,15m,12,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=6. Overlapping zones can affect this comparison.
+AAPL,15m,13,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,15m,14,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,15m,15,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,15m,17,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=4; matching swing points inside zone=5. Overlapping zones can affect this comparison.
+AAPL,15m,18,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=7; matching swing points inside zone=9. Overlapping zones can affect this comparison.
+AAPL,15m,19,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=3; matching swing points inside zone=5. Overlapping zones can affect this comparison.
+AAPL,15m,20,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=3; matching swing points inside zone=6. Overlapping zones can affect this comparison.
+AAPL,15m,21,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=6; matching swing points inside zone=8. Overlapping zones can affect this comparison.
+AAPL,30m,2,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,3,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,4,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,5,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,6,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=3; matching swing points inside zone=4. Overlapping zones can affect this comparison.
+AAPL,30m,7,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=9. Overlapping zones can affect this comparison.
+AAPL,30m,8,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=8. Overlapping zones can affect this comparison.
+AAPL,30m,9,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,30m,10,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=7. Overlapping zones can affect this comparison.
+AAPL,30m,11,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=5. Overlapping zones can affect this comparison.
+AAPL,30m,12,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=5. Overlapping zones can affect this comparison.
+AAPL,30m,13,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=6; matching swing points inside zone=7. Overlapping zones can affect this comparison.
+AAPL,30m,17,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,18,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,19,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,20,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,26,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,30m,27,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=5; matching swing points inside zone=6. Overlapping zones can affect this comparison.
+AAPL,30m,28,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=4; matching swing points inside zone=5. Overlapping zones can affect this comparison.
+AAPL,30m,29,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,30m,29,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=1; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,30m,30,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,5,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,6,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,8,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,1h,9,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,1h,11,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,1h,12,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,1h,16,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,18,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,19,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,20,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,21,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,24,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,31,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=2; matching swing points inside zone=3. Overlapping zones can affect this comparison.
+AAPL,1h,32,WARNING,TOUCH_COUNT_SWING_MISMATCH,Recorded TOUCH_COUNT=3; matching swing points inside zone=4. Overlapping zones can affect this comparison.
+AAPL,1h,33,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,34,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1h,35,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,2,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,3,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,6,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,7,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,8,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,9,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,10,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,11,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,14,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,16,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,17,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,18,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,19,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,20,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,22,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,23,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,24,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,25,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,26,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,28,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,29,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,30,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,31,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,32,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,33,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,34,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,35,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,39,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,40,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,41,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,43,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,44,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,46,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1d,47,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,2,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,3,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,4,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,5,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,6,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,8,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,9,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,10,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,11,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,12,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,13,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,14,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,15,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,16,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,17,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,18,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,19,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,20,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,21,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,22,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,24,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,25,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.
+AAPL,1w,26,WARNING,LOW_TOUCH_COUNT,TOUCH_COUNT 1 is below configured minimum 2.

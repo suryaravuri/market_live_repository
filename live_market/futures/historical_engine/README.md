@@ -1,0 +1,8 @@
+# Historical Data Engine V1 — research audit
+Extract at C:\TradingEdge. Requires existing database framework, Metadata Validator V2 rules_v2.py and databento_dbn. No new dependencies. No existing files overwritten. Run from project root with venv active.
+
+    python -m unittest live_market.futures.historical_engine.tests.test_engine -v
+    python -u -m live_market.futures.historical_engine.pipeline --symbols ES.c.0 --start 2026-11-01T00:00:00Z --end 2026-12-05T00:00:00Z
+    python -u -m live_market.futures.historical_engine.pipeline --all
+
+Reports in logs/validation. Read-only repeatable-read transaction; server cursor streams bars per alias; metadata loaded per contract. Stop collectors if you need a stable baseline. Full run may be slow. No paid API calls. No P&L or trades. Bars observed at end of minute, definitions at start; timestamps assumed UTC and minute aligned. OI/settlement events available at max(receive,event); replay NEW/DELETE per reporting timestamp; same-order conflicting payloads blocked. 72-hour elapsed freshness is a configurable diagnostic, not an exchange session policy. No cross-contract statistics transfer. Rollovers detected only when new contract bar observed; no retrospective fills. Partial known degraded dates flagged. Calendar remains unverified, not an exchange calendar implementation. Product specifications are candidates from V2, not independent exchange verification. Sequence ordering and deletion semantics require provider validation. No proof of complete history, no production certification. Full database integration not tested here. Reports aggregate counts, not a globally merged multi-asset replay. No master runner changes.

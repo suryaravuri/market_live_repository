@@ -1,0 +1,117 @@
+{
+  "timezone": "America/Chicago",
+  "products": {
+    "ES": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "MES": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "NQ": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "MNQ": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "YM": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "MYM": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "RTY": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "M2K": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "GC": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "MGC": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "SI": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "SIL": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "CL": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "MCL": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "NG": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    },
+    "MNG": {
+      "open_ct": "17:00",
+      "close_ct": "16:00",
+      "source": "https://www.cmegroup.com/trading-hours",
+      "historical_verified": false,
+      "notes": "Provisional regular template; product-specific historical hours not independently verified, including intraday halts."
+    }
+  }
+}

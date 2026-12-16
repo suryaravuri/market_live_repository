@@ -1,0 +1,9 @@
+DATASET = 'GLBX.MDP3'
+FUTURES_GROUPS = {'Equity Indices': dict(zip('ES MES NQ MNQ YM MYM RTY M2K'.split(), ['S&P 500','Micro S&P 500','Nasdaq-100','Micro Nasdaq-100','Dow Jones','Micro Dow Jones','Russell 2000','Micro Russell 2000'])), 'Metals': {'GC':'Gold','MGC':'Micro Gold','SI':'Silver','SIL':'Micro Silver'}, 'Energy': {'CL':'Crude Oil','MCL':'Micro Crude Oil','NG':'Natural Gas','MNG':'Micro Natural Gas'}}
+FUTURES_NAMES = {s:n for g in FUTURES_GROUPS.values() for s,n in g.items()}
+FUTURES_SYMBOLS = list(FUTURES_NAMES)
+CONTRACT_SELECTION = {s: {'GC':'n','MGC':'v','SI':'n','SIL':'n'}.get(s,'c') for s in FUTURES_SYMBOLS}
+SYMBOL_MAPPING = {f'{s}.{m}.0':s for s,m in CONTRACT_SELECTION.items()}
+CONTINUOUS_SYMBOLS = list(SYMBOL_MAPPING)
+SCHEMA = 'ohlcv-1m'
+MAX_TEST_COST = .10

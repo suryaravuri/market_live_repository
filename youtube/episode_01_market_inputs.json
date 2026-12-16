@@ -1,0 +1,33 @@
+{
+  "episode": "Trading Edge Episode 1",
+  "recording_date": "2026-12-08",
+  "markets": {
+    "S&P 500": {
+      "support": 7000,
+      "resistance": 7800
+    },
+    "Nasdaq": {
+      "support": 59000,
+      "resistance": 61500
+    },
+    "Dow Jones": {
+      "reference_level_1": 507.98,
+      "reference_level_2": 517.97,
+      "verification_note": "Confirm the instrument and units before labeling these as Dow Jones index levels."
+    },
+    "NIFTY 50": {
+      "support": 25653.47,
+      "resistance": 25700
+    },
+    "BANK NIFTY": {
+      "support": 63883.63,
+      "resistance": 64462.28
+    }
+  },
+  "stocks_to_cover": [
+    "NVIDIA",
+    "Apple",
+    "Tesla"
+  ],
+  "data_source_note": "User-supplied values. No live market data is fetched or inferred."
+}

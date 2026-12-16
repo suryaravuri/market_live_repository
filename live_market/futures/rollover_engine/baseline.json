@@ -1,0 +1,1101 @@
+{
+  "start": "2025-12-01T00:00:00Z",
+  "end": "2026-12-05T00:00:00Z",
+  "max_age_hours": 72,
+  "results": [
+    {
+      "alias": "CL.c.0",
+      "counts": {
+        "bars": 336056,
+        "definition_CANDIDATE": 336056,
+        "OPEN_INTEREST_STALE": 75004,
+        "SETTLEMENT_PRICE_STALE": 60732,
+        "SETTLEMENT_PRICE_AVAILABLE": 267529,
+        "OPEN_INTEREST_AVAILABLE": 260765,
+        "OPEN_INTEREST_UNAVAILABLE": 287,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 7795,
+        "known_degraded_bars": 3060
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            383438
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-01-21T00:01:00+00:00",
+          "new_identity": [
+            1,
+            191166
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-02-22T23:01:00+00:00",
+          "new_identity": [
+            1,
+            768197
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            169926
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-04-22T00:01:00+00:00",
+          "new_identity": [
+            1,
+            670557
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-05-20T00:01:00+00:00",
+          "new_identity": [
+            1,
+            777566
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-23T00:01:00+00:00",
+          "new_identity": [
+            1,
+            362315
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-07-22T00:01:00+00:00",
+          "new_identity": [
+            1,
+            554695
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-08-21T00:01:00+00:00",
+          "new_identity": [
+            1,
+            716552
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-23T00:01:00+00:00",
+          "new_identity": [
+            1,
+            301334
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-10-21T00:01:00+00:00",
+          "new_identity": [
+            1,
+            447685
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-22T23:01:00+00:00",
+          "new_identity": [
+            1,
+            493681
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "ES.c.0",
+      "counts": {
+        "bars": 357802,
+        "definition_CANDIDATE": 357802,
+        "OPEN_INTEREST_STALE": 85239,
+        "SETTLEMENT_PRICE_STALE": 69687,
+        "SETTLEMENT_PRICE_AVAILABLE": 287095,
+        "OPEN_INTEREST_AVAILABLE": 272465,
+        "known_degraded_bars": 3060,
+        "OPEN_INTEREST_UNAVAILABLE": 98,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1020
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42140878
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42140864
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42140870
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            10252
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "GC.n.0",
+      "counts": {
+        "bars": 358900,
+        "definition_CANDIDATE": 358900,
+        "OPEN_INTEREST_STALE": 79297,
+        "SETTLEMENT_PRICE_STALE": 59712,
+        "SETTLEMENT_PRICE_AVAILABLE": 297222,
+        "OPEN_INTEREST_AVAILABLE": 278043,
+        "known_degraded_bars": 3052,
+        "OPEN_INTEREST_UNAVAILABLE": 1560,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1966
+      },
+      "rollovers": [
+        {
+          "observed_at": "2026-01-25T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42000890
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            19181
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-05-24T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42011464
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-07-27T00:01:00+00:00",
+          "new_identity": [
+            1,
+            41271
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-23T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42005245
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "M2K.c.0",
+      "counts": {
+        "bars": 343994,
+        "definition_CANDIDATE": 343994,
+        "OPEN_INTEREST_STALE": 83004,
+        "SETTLEMENT_PRICE_STALE": 68160,
+        "SETTLEMENT_PRICE_AVAILABLE": 274814,
+        "OPEN_INTEREST_AVAILABLE": 260891,
+        "known_degraded_bars": 2917,
+        "OPEN_INTEREST_UNAVAILABLE": 99,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1020
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42002147
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42002073
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42004428
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42004535
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "MCL.c.0",
+      "counts": {
+        "bars": 350703,
+        "definition_CANDIDATE": 350703,
+        "OPEN_INTEREST_STALE": 78532,
+        "SETTLEMENT_PRICE_STALE": 64098,
+        "SETTLEMENT_PRICE_AVAILABLE": 277693,
+        "OPEN_INTEREST_AVAILABLE": 271531,
+        "OPEN_INTEREST_UNAVAILABLE": 640,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 8912,
+        "known_degraded_bars": 3060
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42026516
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-01-18T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42026451
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-02-20T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42026450
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-20T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42024057
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-04-21T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42026448
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-05-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42026750
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42026511
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-07-21T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42025624
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-08-20T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42024444
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-22T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42025985
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-10-20T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42026453
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-20T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42001996
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "MES.c.0",
+      "counts": {
+        "bars": 358253,
+        "definition_CANDIDATE": 358253,
+        "OPEN_INTEREST_STALE": 85253,
+        "SETTLEMENT_PRICE_STALE": 69776,
+        "SETTLEMENT_PRICE_AVAILABLE": 287457,
+        "OPEN_INTEREST_AVAILABLE": 272901,
+        "known_degraded_bars": 3060,
+        "OPEN_INTEREST_UNAVAILABLE": 99,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1020
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42003800
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42005163
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42003239
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42001581
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "MGC.v.0",
+      "counts": {
+        "bars": 357848,
+        "definition_CANDIDATE": 357848,
+        "OPEN_INTEREST_STALE": 80646,
+        "SETTLEMENT_PRICE_STALE": 61021,
+        "SETTLEMENT_PRICE_AVAILABLE": 292556,
+        "OPEN_INTEREST_AVAILABLE": 275021,
+        "OPEN_INTEREST_UNAVAILABLE": 2181,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 4271,
+        "known_degraded_bars": 3060
+      },
+      "rollovers": [
+        {
+          "observed_at": "2026-01-30T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42009907
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-30T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42008160
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-05-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42002887
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-07-31T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42031754
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-27T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42020059
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "MNG.c.0",
+      "counts": {
+        "bars": 238839,
+        "definition_CANDIDATE": 238839,
+        "OPEN_INTEREST_STALE": 53255,
+        "SETTLEMENT_PRICE_STALE": 44584,
+        "SETTLEMENT_PRICE_AVAILABLE": 188900,
+        "OPEN_INTEREST_AVAILABLE": 185216,
+        "OPEN_INTEREST_UNAVAILABLE": 368,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 5355,
+        "known_degraded_bars": 2162
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-28T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42000015
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-01-28T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42002450
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-02-25T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42000250
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-27T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42004369
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-04-28T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42000483
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-05-27T00:02:00+00:00",
+          "new_identity": [
+            1,
+            42008789
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-26T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42010467
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-07-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42002326
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-08-27T00:02:00+00:00",
+          "new_identity": [
+            1,
+            42006446
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-27T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42005173
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-10-28T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42039601
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-25T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42029134
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "MNQ.c.0",
+      "counts": {
+        "bars": 358335,
+        "definition_CANDIDATE": 358335,
+        "OPEN_INTEREST_STALE": 85254,
+        "SETTLEMENT_PRICE_STALE": 69744,
+        "SETTLEMENT_PRICE_AVAILABLE": 287571,
+        "OPEN_INTEREST_AVAILABLE": 272982,
+        "known_degraded_bars": 3060,
+        "OPEN_INTEREST_UNAVAILABLE": 99,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1020
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42004946
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42004936
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42004800
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42005282
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "MYM.c.0",
+      "counts": {
+        "bars": 349616,
+        "definition_CANDIDATE": 349616,
+        "OPEN_INTEREST_STALE": 83144,
+        "SETTLEMENT_PRICE_STALE": 69089,
+        "SETTLEMENT_PRICE_AVAILABLE": 279513,
+        "OPEN_INTEREST_AVAILABLE": 266381,
+        "known_degraded_bars": 2995,
+        "OPEN_INTEREST_UNAVAILABLE": 91,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1014
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42001953
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42002662
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42004247
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42003082
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "NG.c.0",
+      "counts": {
+        "bars": 311834,
+        "definition_CANDIDATE": 311834,
+        "OPEN_INTEREST_STALE": 71553,
+        "SETTLEMENT_PRICE_STALE": 58812,
+        "SETTLEMENT_PRICE_AVAILABLE": 244602,
+        "OPEN_INTEREST_AVAILABLE": 239796,
+        "OPEN_INTEREST_UNAVAILABLE": 485,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 8420,
+        "known_degraded_bars": 2852
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-30T00:01:00+00:00",
+          "new_identity": [
+            1,
+            1000
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-01-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            1021
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-02-26T00:01:00+00:00",
+          "new_identity": [
+            1,
+            1008
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-29T22:01:00+00:00",
+          "new_identity": [
+            1,
+            996
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-04-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            995
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-05-28T00:01:00+00:00",
+          "new_identity": [
+            1,
+            994
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-28T22:01:00+00:00",
+          "new_identity": [
+            1,
+            992
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-07-30T00:01:00+00:00",
+          "new_identity": [
+            1,
+            978
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-08-28T00:01:00+00:00",
+          "new_identity": [
+            1,
+            973
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            967
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-10-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            953
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-26T00:01:00+00:00",
+          "new_identity": [
+            1,
+            1804
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "NQ.c.0",
+      "counts": {
+        "bars": 356668,
+        "definition_CANDIDATE": 356668,
+        "OPEN_INTEREST_STALE": 85214,
+        "SETTLEMENT_PRICE_STALE": 69659,
+        "SETTLEMENT_PRICE_AVAILABLE": 285989,
+        "OPEN_INTEREST_AVAILABLE": 271357,
+        "known_degraded_bars": 3055,
+        "OPEN_INTEREST_UNAVAILABLE": 97,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1020
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42002475
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42004058
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42004177
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            261401
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "RTY.c.0",
+      "counts": {
+        "bars": 344455,
+        "definition_CANDIDATE": 344455,
+        "OPEN_INTEREST_STALE": 83169,
+        "SETTLEMENT_PRICE_STALE": 68601,
+        "SETTLEMENT_PRICE_AVAILABLE": 274844,
+        "OPEN_INTEREST_AVAILABLE": 261189,
+        "known_degraded_bars": 2909,
+        "OPEN_INTEREST_UNAVAILABLE": 97,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1010
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42005017
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42003216
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42001851
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42012034
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "SIL.n.0",
+      "counts": {
+        "bars": 354805,
+        "definition_CANDIDATE": 354805,
+        "OPEN_INTEREST_STALE": 80312,
+        "SETTLEMENT_PRICE_STALE": 60647,
+        "SETTLEMENT_PRICE_AVAILABLE": 290899,
+        "OPEN_INTEREST_AVAILABLE": 272480,
+        "OPEN_INTEREST_UNAVAILABLE": 2013,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 3259,
+        "known_degraded_bars": 3056
+      },
+      "rollovers": [
+        {
+          "observed_at": "2026-02-27T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42005595
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-04-30T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42007071
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-29T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42019894
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-08-30T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42002352
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-27T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42064939
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "SI.n.0",
+      "counts": {
+        "bars": 342514,
+        "definition_CANDIDATE": 342514,
+        "OPEN_INTEREST_STALE": 76871,
+        "SETTLEMENT_PRICE_STALE": 59032,
+        "SETTLEMENT_PRICE_AVAILABLE": 281693,
+        "OPEN_INTEREST_AVAILABLE": 265550,
+        "known_degraded_bars": 2916,
+        "OPEN_INTEREST_UNAVAILABLE": 93,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 1789
+      },
+      "rollovers": [
+        {
+          "observed_at": "2026-02-22T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42007438
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-04-17T00:02:00+00:00",
+          "new_identity": [
+            1,
+            11762
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-17T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42014414
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-08-20T00:02:00+00:00",
+          "new_identity": [
+            1,
+            701
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-11-20T00:02:00+00:00",
+          "new_identity": [
+            1,
+            42006209
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    },
+    {
+      "alias": "YM.c.0",
+      "counts": {
+        "bars": 344605,
+        "definition_CANDIDATE": 344605,
+        "OPEN_INTEREST_STALE": 82317,
+        "SETTLEMENT_PRICE_STALE": 68571,
+        "SETTLEMENT_PRICE_AVAILABLE": 275037,
+        "OPEN_INTEREST_AVAILABLE": 262198,
+        "known_degraded_bars": 2931,
+        "OPEN_INTEREST_UNAVAILABLE": 90,
+        "SETTLEMENT_PRICE_UNAVAILABLE": 997
+      },
+      "rollovers": [
+        {
+          "observed_at": "2025-12-21T23:01:00+00:00",
+          "new_identity": [
+            1,
+            42005850
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-03-22T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42004838
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-06-19T00:01:00+00:00",
+          "new_identity": [
+            1,
+            42003638
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        },
+        {
+          "observed_at": "2026-09-20T22:01:00+00:00",
+          "new_identity": [
+            1,
+            42004778
+          ],
+          "action": "RESET_REQUIRED_NO_SYNTHETIC_FILL"
+        }
+      ],
+      "financial_backtest": "BLOCKED",
+      "calendar": "UNVERIFIED"
+    }
+  ],
+  "status": "RESEARCH_AUDIT_COMPLETE",
+  "limitations": [
+    "Exchange specifications and session calendars unverified",
+    "UTC elapsed age is diagnostic only",
+    "No execution simulation or provider completeness proof"
+  ]
+}

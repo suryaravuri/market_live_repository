@@ -1,0 +1,66 @@
+{
+  "source": "https://www.cmegroup.com/trading-hours",
+  "windows": [
+    {
+      "start": "2025-12-24",
+      "end": "2025-12-26",
+      "name": "Christmas 2025 (unverified window)",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2025-12-31",
+      "end": "2026-01-02",
+      "name": "New Year",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-01-18",
+      "end": "2026-01-20",
+      "name": "MLK",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-02-15",
+      "end": "2026-02-17",
+      "name": "Presidents",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-04-02",
+      "end": "2026-04-04",
+      "name": "Good Friday",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-05-24",
+      "end": "2026-05-26",
+      "name": "Memorial",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-06-18",
+      "end": "2026-06-19",
+      "name": "Juneteenth",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-07-03",
+      "end": "2026-07-05",
+      "name": "Independence",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-09-06",
+      "end": "2026-09-08",
+      "name": "Labor",
+      "exact_hours_verified": false
+    },
+    {
+      "start": "2026-11-25",
+      "end": "2026-11-28",
+      "name": "Thanksgiving (includes conservative buffer)",
+      "exact_hours_verified": false
+    }
+  ],
+  "overrides": {}
+}

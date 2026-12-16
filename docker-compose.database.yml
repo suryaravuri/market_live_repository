@@ -1,0 +1,61 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: trading-edge-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: trading_edge
+      POSTGRES_USER: trading_edge
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Password required}
+      TZ: UTC
+
+    ports:
+      - "127.0.0.1:5433:5432"
+
+    volumes:
+      - trading_edge_pgdata:/var/lib/postgresql/data
+
+    command:
+      - postgres
+      - -c
+      - shared_buffers=512MB
+      - -c
+      - effective_cache_size=2GB
+      - -c
+      - maintenance_work_mem=256MB
+      - -c
+      - work_mem=8MB
+      - -c
+      - max_connections=50
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trading_edge -d trading_edge"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+    shm_size: 512mb
+
+  pgadmin:
+    image: dpage/pgadmin4:9
+    container_name: trading-edge-pgadmin
+    restart: unless-stopped
+
+    environment:
+      PGADMIN_DEFAULT_EMAIL: ${PGADMIN_EMAIL}
+      PGADMIN_DEFAULT_PASSWORD: ${PGADMIN_PASSWORD:?Password required}
+
+    ports:
+      - "127.0.0.1:5050:80"
+
+    volumes:
+      - trading_edge_pgadmin:/var/lib/pgadmin
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  trading_edge_pgdata:
+  trading_edge_pgadmin:

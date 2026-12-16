@@ -1,0 +1,6 @@
+ADX_PERIOD=14
+ADX_WEAK=20
+ADX_TREND=25
+VOL_WINDOW=100
+PRIMARY_MINUTES=15
+MODES=('baseline','trend','trend_volatility')

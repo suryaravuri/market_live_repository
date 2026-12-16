@@ -1,0 +1,79 @@
+[
+  {
+    "id": "es",
+    "url": "https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500/specs",
+    "scope": "ES",
+    "finding": "Globex regular 17:00\u201316:00 CT; 50 USD per point; outright tick 0.25.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  },
+  {
+    "id": "mng",
+    "url": "https://www.cmegroup.com/markets/energy/natural-gas/micro-henry-hub-natural-gas/specs",
+    "scope": "MNG",
+    "finding": "Globex regular 17:00\u201316:00 CT; 1000 MMBtu; outright tick 0.001; financial settlement.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  },
+  {
+    "id": "mng_fact",
+    "url": "https://www.cmegroup.com/markets/energy/files/getting-started-with-micro-henry-hub-natural-gas.pdf",
+    "scope": "MNG",
+    "finding": "Earlier product fact sheet corroborates size, tick and regular schedule; exact validity interval not established.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  },
+  {
+    "id": "holiday",
+    "url": "https://www.cmegroup.com/trading-hours",
+    "scope": "ALL",
+    "finding": "Holiday schedule source; floor hours are not Globex hours. Exact product-specific early closes not extracted.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  },
+  {
+    "id": "ohlcv",
+    "url": "https://databento.com/docs/schemas/ohlcv",
+    "scope": "GLBX.MDP3",
+    "finding": "Empty trade intervals produce no bar; interval start timestamp based on trade receive time.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  },
+  {
+    "id": "stats",
+    "url": "https://databento.com/docs/schemas/statistics",
+    "scope": "GLBX.MDP3",
+    "finding": "Settlement type 3, open interest type 9; reference timestamp and update actions; settlement flags distinguish preliminary/final.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  },
+  {
+    "id": "bulletin",
+    "url": "https://www.cmegroup.com/market-data/daily-bulletin.html",
+    "scope": "ALL",
+    "finding": "Bulletin currently describes preliminary around midnight CT and final 10 CT next business day; announced change 2027-01-01 to preliminary 07 CT. Not a feed publication deadline.",
+    "reviewed_at": "2026-12-15T16:21:00Z",
+    "effective_from": null,
+    "effective_to": null,
+    "status": "CANDIDATE",
+    "artifact_type": "research_summary_not_original_document"
+  }
+]

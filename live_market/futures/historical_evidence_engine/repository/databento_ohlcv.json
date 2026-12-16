@@ -1,0 +1,9 @@
+{
+  "url": "https://databento.com/docs/schemas/ohlcv",
+  "scope": "Current public documentation, historical effective dates unknown",
+  "findings": [
+    "Bar timestamps identify interval start.",
+    "Empty trade intervals have no bar.",
+    "Aggregation uses trade receive timestamps."
+  ]
+}

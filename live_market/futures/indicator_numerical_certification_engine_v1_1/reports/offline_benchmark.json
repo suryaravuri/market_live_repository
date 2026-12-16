@@ -1,0 +1,76 @@
+{
+  "status": "OFFLINE_SYNTHETIC_BENCHMARK_ONLY",
+  "financial_backtest": "BLOCKED",
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "matrix": {
+    "rows": 359,
+    "v1_seconds": 5.325482979000014,
+    "v1_1_seconds": 1.8978278409999803,
+    "speedup": 2.8060938215523152,
+    "regression": {
+      "status": "MATCH",
+      "passed": true,
+      "checks": {
+        "maximum_errors": true,
+        "fingerprints": true,
+        "no_finite_comparisons": true,
+        "es_saved_cases": true,
+        "counts": true,
+        "numerical_checks": true,
+        "prefix_not_regressed": true
+      },
+      "old_prefix_failures": 0,
+      "new_prefix_failures": 0,
+      "new_empty_prefix_equal": 0
+    },
+    "optimization": {
+      "logical_aggregation_sequences": 48,
+      "unique_aggregation_sequences": 20,
+      "logical_indicator_calculations": 192,
+      "unique_indicator_calculations": 32,
+      "logical_strategy_groups": 32,
+      "unique_strategy_groups": 7,
+      "decimal_cache_hits": 0,
+      "decimal_cache_misses": 0,
+      "decimal_cache_maxsize": 32768
+    }
+  },
+  "mismatch_stress": {
+    "logical_records": 6400,
+    "bundles": 100,
+    "lossless_event_multiset": true,
+    "v1_seconds": 0.8101030800000331,
+    "v1_1_seconds": 0.012938184000006459,
+    "speedup": 62.61335284763524,
+    "decimal_cache_hits": 187,
+    "decimal_cache_misses": 13,
+    "exports": {
+      "full": {
+        "logical_records": 6400,
+        "physical_records": 6400,
+        "gzip_bytes": 94529,
+        "plain_bytes": 7708384,
+        "encode_compress_seconds": 0.230523,
+        "omitted_legacy_bb_records": 0
+      },
+      "compact": {
+        "logical_records": 6400,
+        "physical_records": 100,
+        "gzip_bytes": 16704,
+        "plain_bytes": 295399,
+        "encode_compress_seconds": 0.010035,
+        "omitted_legacy_bb_records": 0
+      },
+      "summary": {
+        "logical_records": 6400,
+        "physical_records": 0,
+        "gzip_bytes": 20,
+        "plain_bytes": 0,
+        "encode_compress_seconds": 0.000151,
+        "omitted_legacy_bb_records": 6400
+      }
+    }
+  }
+}

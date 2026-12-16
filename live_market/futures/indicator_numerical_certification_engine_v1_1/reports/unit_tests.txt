@@ -1,0 +1,28 @@
+test_actual_prefix_reaggregation (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_actual_prefix_reaggregation) ... ok
+test_all_archived_cases (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_all_archived_cases) ... ok
+test_checkpoint_integrity_and_config (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_checkpoint_integrity_and_config) ... ok
+test_full_batch_vs_stream_and_production_formula (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_full_batch_vs_stream_and_production_formula) ... ok
+test_independent_vwap (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_independent_vwap) ... ok
+test_large_price_low_volatility (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_large_price_low_volatility) ... ok
+test_mature_real_evaluator_and_strategy_difference (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_mature_real_evaluator_and_strategy_difference) ... ok
+test_offline_no_db (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_offline_no_db) ... {'cases': 64, 'saved_over_tolerance': 64, 'stable_decimal_pass': 64, 'saved_stream_decimal_pass': 64, 'saved_pandas_decimal_fail': 64}
+OFFLINE_FIXTURE_ONLY; financial backtest BLOCKED
+ok
+test_reconciliation_gate (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_reconciliation_gate) ... ok
+test_session_gap_rollover_and_causality (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_session_gap_rollover_and_causality) ... ok
+test_sparse_full_matrix_and_determinism (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_sparse_full_matrix_and_determinism) ... ok
+test_stream_recovery (live_market.futures.indicator_numerical_certification_engine_v1.test_engine.Tests.test_stream_recovery) ... ok
+test_baseline_provenance_and_incompatibility (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_baseline_provenance_and_incompatibility) ... ok
+test_checkpoint_and_review_zip (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_checkpoint_and_review_zip) ... ok
+test_decimal_cache_exact (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_decimal_cache_exact) ... ok
+test_empty_prefix_all_16_contexts_regression (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_empty_prefix_all_16_contexts_regression) ... ok
+test_es_target_replay_exact (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_es_target_replay_exact) ... ok
+test_exact_grouping_and_sign_of_zero (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_exact_grouping_and_sign_of_zero) ... ok
+test_full_matrix_v1_regression (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_full_matrix_v1_regression) ... ok
+test_lossless_comparator_all_contexts_and_export_modes (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_lossless_comparator_all_contexts_and_export_modes) ... ok
+test_real_prefix_failure_not_suppressed (live_market.futures.indicator_numerical_certification_engine_v1_1.test_engine.Tests.test_real_prefix_failure_not_suppressed) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 14.097s
+
+OK

@@ -1,0 +1,10 @@
+# Historical Evidence Certification V2 — diagnostic scaffold
+Extract into existing TradingEdge root. Requires previously installed engines and dependencies. No network calls in runtime. Current official research summaries are not original archived documents; hashes prove local integrity only. Existing V1 holiday windows and candidate contract specifications are inherited; no exact historical early-close intervals are certified. The closure registry intentionally returns false for all intervals; the existing continuity evidence profile remains reset-only. No automatic approval mechanism. All eight gates remain unresolved. No candles are synthesized.
+
+Run from project root:
+
+    python -m unittest live_market.futures.historical_evidence_certification_engine_v2.test_engine -v
+    python -m live_market.futures.historical_evidence_certification_engine_v2.pipeline --offline --run-dir logs/validation/evidence-v2-offline
+    python -u -m live_market.futures.historical_evidence_certification_engine_v2.pipeline --symbols ES.c.0 MNG.c.0 --workers 2 --dataset-id trading-edge-dec04-frozen --run-dir logs/validation/evidence-v2-pilot --resume
+
+Gap inventory includes leading/trailing and interior missing minutes, rollover gaps separately, observed provisional-closed bars. Calendar classification is inherited and provisional. No inference of no-trade from missing OHLCV. Reports: manifest, summary, gates.csv, per-alias JSON and gzip gap records plus checkpoint hashes. Resume requires same config and source/evidence hashes. Dataset ID is operator assertion, not database content hash; keep database frozen. Hard termination can leave RUNNING.lock; remove only after verifying no workers remain. Each worker uses its own read-only repeatable-read snapshot. No actual indicator recalculation or certification changes in this package. Historical publication deadlines, exact product schedules, vendor completeness and effective-date source artifacts require independent review before implementing positive approvals.

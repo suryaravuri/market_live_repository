@@ -1,0 +1,21 @@
+{
+  "chart_timeframe": "1d",
+  "lookback_bars": 90,
+  "show_candlesticks": true,
+  "show_support_resistance": true,
+  "show_zone_labels": false,
+  "show_ema20": true,
+  "show_ema50": true,
+  "show_sma200": true,
+  "show_volume": true,
+  "show_rsi": true,
+  "show_macd": true,
+  "show_adx": true,
+  "show_rvol": true,
+  "show_timeframe_trend": true,
+  "show_bull_bear_scores": true,
+  "width": 16,
+  "height": 9,
+  "dpi": 140,
+  "max_zones_per_type": 3
+}

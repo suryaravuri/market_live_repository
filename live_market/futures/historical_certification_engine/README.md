@@ -1,0 +1,13 @@
+# Historical certification V1 (diagnostic, fail closed)
+Extract at C:\TradingEdge. Requires existing database framework, historical engine, rollover engine, specification engine, session calendar V1/V2 and their dependencies. No files replaced. Run from project root in activated venv:
+
+    python -m unittest live_market.futures.historical_certification_engine.test_certification -v
+    python -m live_market.futures.historical_certification_engine.pipeline --evidence-only
+    python -u -m live_market.futures.historical_certification_engine.pipeline --symbols ES.c.0 MNG.c.0
+    python -u -m live_market.futures.historical_certification_engine.pipeline --all
+
+Fixed UTC range Dec 1 2025 through Dec 5 2026 exclusive; 200 warmup, max age one provisional session, stats not required, provisional allowed. Four legacy policies replayed in one read-only transaction. Exact policy counter comparison to uploaded full reports (1/3/5 minute); strict from 3 minute report. No API calls, no synthetic candles. Outputs logs/validation historical-certification timestamp JSON, gate CSV, anomaly JSONL (database runs). Nonzero exit on regression or indicator replay failure; diagnostic success does NOT mean financial approval.
+
+Evidence: CME https://www.cmegroup.com/trading-hours reviewed Dec 12 2026 lists 2026 Globex holiday windows and separate settlement notices. Exact product hours and early closes not retrieved; Christmas 2025 unresolved. Existing contract spec sources and candidate values inherited, effective intervals unknown. OI and settlement reference-date conventions and publication deadlines unknown. No schedule is certified. All mandatory evidence gates intentionally hard-blocked in this release; future reviewed evidence and implementation needed to unlock. Do not manually flip booleans. Boundary records report actual OHLCV and identities, not proof of valid/invalid boundary trades. Mixed gap counts separate candidates, effective preservation and overridden candidates; legacy policy eligibility unchanged for regression. Provisional closure is not verified closure. No independent no-trade evidence.
+
+Indicators: SMA-seeded EMA 9/12/20/26/50/200, Wilder RSI14 (flat=50), ATR14, MACD12/26/9; observed bars only, reset on legacy reset triggers, no updates on invalid bars. Synthetic numerical tests and historical replay diagnostics, not equivalence to production indicator code or proof of safe gap continuity. Replay errors block diagnostic completion. Historical replay not tested against user's PostgreSQL in development. No certification of leading/trailing gaps, provider revisions or executable fills. Reports include baseline counters, not row-level baseline hashes. No production database modifications. 

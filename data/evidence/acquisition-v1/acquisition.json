@@ -1,0 +1,45 @@
+[
+  {
+    "id": "es",
+    "status": "FAILED",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "mng",
+    "status": "FAILED",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "mng_fact",
+    "status": "FAILED",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "holiday",
+    "status": "FAILED",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "ohlcv",
+    "url": "https://databento.com/docs/schemas/ohlcv",
+    "requested_url": "https://databento.com/docs/schemas/ohlcv",
+    "sha256": "bf14760507b026b9d618900a0c64084b830b6ec0864a33d47e0c2cffc9a5d8c0",
+    "mime": "text/html",
+    "retrieved_at": "2026-12-15T16:36:27.067808+00:00",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "stats",
+    "url": "https://databento.com/docs/schemas/statistics",
+    "requested_url": "https://databento.com/docs/schemas/statistics",
+    "sha256": "58e5e820dc34b275f2288f3abbe4aa157a4587f37df5c159f6db919d25a64a94",
+    "mime": "text/html",
+    "retrieved_at": "2026-12-15T16:36:27.231876+00:00",
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "bulletin",
+    "status": "FAILED",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

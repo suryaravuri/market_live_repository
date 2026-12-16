@@ -1,0 +1,7 @@
+{
+  "source_archive": "indicator-cert-v1-es.zip",
+  "archive_sha256": "50a759a9e749f21222488cf4437a48e89130ad80d3fad2c89e00f65e1561da93",
+  "member": "indicator-cert-v1-es/ES.c.0.json",
+  "member_sha256": "96ed093ce58b431b63d14151fbea97ad5d0b68a194fbe8a517caf0851faa32ed",
+  "source_version": "1.0.0"
+}

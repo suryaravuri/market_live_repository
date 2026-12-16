@@ -1,0 +1,98 @@
+{
+  "ES.c.0": {
+    "bars": 357802,
+    "rollovers": 4,
+    "research_eligible": 314161,
+    "research_blocked": 43641
+  },
+  "MES.c.0": {
+    "bars": 358253,
+    "rollovers": 4,
+    "research_eligible": 316870,
+    "research_blocked": 41383
+  },
+  "NQ.c.0": {
+    "bars": 356668,
+    "rollovers": 4,
+    "research_eligible": 307469,
+    "research_blocked": 49199
+  },
+  "MNQ.c.0": {
+    "bars": 358335,
+    "rollovers": 4,
+    "research_eligible": 318525,
+    "research_blocked": 39810
+  },
+  "YM.c.0": {
+    "bars": 344605,
+    "rollovers": 4,
+    "research_eligible": 174705,
+    "research_blocked": 169900
+  },
+  "MYM.c.0": {
+    "bars": 349616,
+    "rollovers": 4,
+    "research_eligible": 196396,
+    "research_blocked": 153220
+  },
+  "RTY.c.0": {
+    "bars": 344455,
+    "rollovers": 4,
+    "research_eligible": 177654,
+    "research_blocked": 166801
+  },
+  "M2K.c.0": {
+    "bars": 343994,
+    "rollovers": 4,
+    "research_eligible": 151570,
+    "research_blocked": 192424
+  },
+  "GC.n.0": {
+    "bars": 358900,
+    "rollovers": 5,
+    "research_eligible": 290746,
+    "research_blocked": 68154
+  },
+  "MGC.v.0": {
+    "bars": 357848,
+    "rollovers": 5,
+    "research_eligible": 316679,
+    "research_blocked": 41169
+  },
+  "SI.n.0": {
+    "bars": 342514,
+    "rollovers": 5,
+    "research_eligible": 118278,
+    "research_blocked": 224236
+  },
+  "SIL.n.0": {
+    "bars": 354805,
+    "rollovers": 5,
+    "research_eligible": 244278,
+    "research_blocked": 110527
+  },
+  "CL.c.0": {
+    "bars": 336056,
+    "rollovers": 12,
+    "research_eligible": 216405,
+    "research_blocked": 119651
+  },
+  "MCL.c.0": {
+    "bars": 350703,
+    "rollovers": 12,
+    "research_eligible": 243498,
+    "research_blocked": 107205
+  },
+  "NG.c.0": {
+    "bars": 311834,
+    "rollovers": 12,
+    "research_eligible": 97100,
+    "research_blocked": 214734
+  },
+  "MNG.c.0": {
+    "bars": 238839,
+    "rollovers": 12,
+    "research_eligible": 6312,
+    "research_blocked": 232527
+  }
+}

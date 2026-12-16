@@ -1,0 +1,354 @@
+[
+  {
+    "alias": "GC.n.0",
+    "ts": "2026-11-19T22:00:00+00:00",
+    "previous_ts": "2026-11-19T21:59:00+00:00",
+    "identity": [
+      1,
+      41271
+    ],
+    "trading_date": "2026-11-19",
+    "session": "PROVISIONAL_CLOSED",
+    "ohlcv": {
+      "open": 3627.9,
+      "high": 3627.9,
+      "low": 3627.9,
+      "close": 3627.9,
+      "volume": 1
+    },
+    "policies": {
+      "0": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "1": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "3": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "5": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      }
+    }
+  },
+  {
+    "alias": "MGC.v.0",
+    "ts": "2026-10-26T21:00:00+00:00",
+    "previous_ts": "2026-10-26T20:59:00+00:00",
+    "identity": [
+      1,
+      42031754
+    ],
+    "trading_date": "2026-10-26",
+    "session": "PROVISIONAL_CLOSED",
+    "ohlcv": {
+      "open": 4031.0,
+      "high": 4031.0,
+      "low": 4031.0,
+      "close": 4031.0,
+      "volume": 1
+    },
+    "policies": {
+      "0": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "1": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "3": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "5": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      }
+    }
+  },
+  {
+    "alias": "SIL.n.0",
+    "ts": "2026-10-26T21:00:00+00:00",
+    "previous_ts": "2026-10-26T20:59:00+00:00",
+    "identity": [
+      1,
+      42002352
+    ],
+    "trading_date": "2026-10-26",
+    "session": "PROVISIONAL_CLOSED",
+    "ohlcv": {
+      "open": 54.04,
+      "high": 54.04,
+      "low": 54.04,
+      "close": 54.04,
+      "volume": 1
+    },
+    "policies": {
+      "0": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "1": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "3": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "5": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      }
+    }
+  },
+  {
+    "alias": "MNG.c.0",
+    "ts": "2026-12-03T22:00:00+00:00",
+    "previous_ts": "2026-12-03T21:59:00+00:00",
+    "identity": [
+      1,
+      42029134
+    ],
+    "trading_date": "2026-12-03",
+    "session": "PROVISIONAL_CLOSED",
+    "ohlcv": {
+      "open": 3.682,
+      "high": 3.682,
+      "low": 3.682,
+      "close": 3.682,
+      "volume": 1
+    },
+    "policies": {
+      "0": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "1": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "3": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      },
+      "5": {
+        "elapsed": 0,
+        "open_minutes": 0,
+        "provisional_closed": 0,
+        "unknown": 0,
+        "rollover": 0,
+        "candidate": false,
+        "effective_preservation": false,
+        "overridden": false,
+        "resets": [
+          "INVALID_BAR"
+        ],
+        "reasons": [
+          "SESSION",
+          "WARMUP"
+        ]
+      }
+    }
+  }
+]
