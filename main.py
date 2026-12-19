@@ -9,7 +9,7 @@ from reports.report_manager import create_reports
 
 def main():
     load_dotenv()
-    p=argparse.ArgumentParser(description="StockScanner: candle analysis, forecasts, options research and reports")
+    p=argparse.ArgumentParser(description="StockScanner: multi-timeframe analysis, Ichimoku, Fibonacci, forecasts, options research and reports")
     p.add_argument("--symbols",nargs="+",default=None)
     p.add_argument("--timeframes",nargs="+",default=TIMEFRAMES)
     p.add_argument("--seed-demo",action="store_true")

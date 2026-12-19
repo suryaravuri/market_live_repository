@@ -35,3 +35,16 @@ Edit `youtube/chart_settings.json` to switch individual overlays/panels on or of
 - Date/hour formatting test passed; minute/second text was absent.
 - Frozen indicator and support/resistance baseline files were verified byte-for-byte unchanged.
 - MP4 encoding was not executed in this environment because this archive contains no narration MP3 files. Run the command above on the Windows installation to generate the new MP4 drafts with its narration files and FFmpeg setup.
+
+
+## Production scanner: Ichimoku Cloud and Fibonacci
+
+- Added a separate production Ichimoku engine; the frozen baseline indicator module remains unchanged.
+- Added standard 9/26/52 Ichimoku calculations, 26-candle cloud displacement, Tenkan/Kijun cross, Chikou confirmation based only on prior candles, and projected-cloud bias.
+- Added a production Fibonacci engine using the latest alternating confirmed swing pivots from the existing swing detector.
+- Outputs retracement ratios 23.6%, 38.2%, 50%, 61.8%, 78.6%, and extension ratios 127.2%, 161.8%, 200%.
+- A retracement rejection requires a candle touch and a close back through the level in the impulse direction.
+- Added final-row technical confluence when an Ichimoku trend alignment and same-direction Fibonacci rejection agree.
+- Added per-symbol/timeframe Fibonacci CSV output and a Fibonacci Levels sheet to consolidated and individual Excel reports.
+- No database schema changes and no broker order execution were added.
+- Evidence status is explicitly research-only / not backtest-validated. Local pytest validation is still required after checking out this feature branch.
