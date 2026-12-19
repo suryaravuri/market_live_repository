@@ -33,5 +33,8 @@ def create_reports(symbols, run_id):
             summary[summary.symbol==sym].to_excel(w,index=False,sheet_name="Timeframes")
             forecasts[forecasts.symbol==sym].to_excel(w,index=False,sheet_name="Forecasts")
             options[options.symbol==sym].to_excel(w,index=False,sheet_name="Options")
+            fibonacci_levels[fibonacci_levels.SYMBOL==sym].to_excel(
+                w,index=False,sheet_name="Fibonacci Levels"
+            )
         individual.append(str(path))
     return {"consolidated":str(consolidated),"individual":individual}
